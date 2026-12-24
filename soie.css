@@ -1,0 +1,48 @@
+/* SOIE DE NUIT | editorial photographic art direction. No synthetic glow or steam over live footage. */
+:root{--bg:#191614;--paper:#f7ebd9;--muted:#c1afa0;--gold:#cba579;--line:#e5c9a420;--dark:#241d19}
+:root[data-theme=light]{--bg:#f6f0e5;--paper:#33251e;--muted:#675649;--gold:#936840;--line:#6e50312b;--dark:#ece1d2}
+.header{background:#191614f2;gap:18px;padding:0 4vw}.header .brand{font-size:21px;letter-spacing:.085em;flex-shrink:0}.brand-word{white-space:nowrap}.header nav{gap:18px}
+.header .monogram{border-radius:50%;font-size:32px;width:42px;height:42px;flex-shrink:0}
+.hero{height:calc(100svh - 76px);min-height:620px;max-height:960px;align-items:flex-end;justify-content:center;background:#201714;color:#fff1dd}
+.hero .hero-image{transform:none;background:linear-gradient(0deg,#15110f 0%,#15110f20 65%),url(assets/v52-hero-film.webp) center/cover no-repeat}
+:root[data-theme=light] .hero .hero-image{background:linear-gradient(0deg,#15110f 0%,#15110f20 65%),url(assets/v52-hero-film.webp) center/cover no-repeat}
+.hero-film-wrap video{object-position:50% 42%;filter:saturate(.91) contrast(1.035)}
+.hero .hero-film-shade,:root[data-theme=light] .hero .hero-film-shade{background:linear-gradient(0deg,rgba(19,15,12,.94) 0%,rgba(19,15,12,.84) 15%,rgba(19,15,12,.55) 30%,rgba(19,15,12,.04) 65%,rgba(19,15,12,.12) 100%)}
+.hero-atmosphere{display:none!important}
+.hero .hero-content{max-width:1240px;width:calc(100% - 90px);margin:0 auto 60px;padding:0 0 15px;text-align:center}
+.hero .hero-kicker{justify-content:center;font-size:12px;letter-spacing:.43em;margin:0 0 16px;color:#e9caa2}.hero .hero-kicker span{color:#d1ad82}
+.hero .hero-content h1,:root[data-theme=light] .hero h1{color:#fff3e0;font-size:clamp(61px,9.15vw,147px);letter-spacing:.018em;line-height:1.04;margin:0 0 13px;font-weight:400;text-shadow:0 2px 15px #130f0a45}
+.hero .hero-content>p.hero-subtitle,:root[data-theme=light] .hero-content>p.hero-subtitle{color:#f5e3ce;max-width:none;font-size:clamp(15px,1.4vw,19px);letter-spacing:.035em}
+.hero .actions{justify-content:center;margin-top:22px}
+.hero .primary{background:#d8b58c;color:#251913;border-color:#d8b58c}
+.hero .ghost,:root[data-theme=light] .hero .ghost{background:#1c171385;color:#fff1dd;border-color:#f1d4ae77}
+.hero .hero-foot,:root[data-theme=light] .hero-foot{color:#e7caa6;font-size:10px;inset-inline:4vw;bottom:17px}
+.section{max-width:1560px;padding:95px clamp(25px,6vw,91px)}
+.section-head h2{font-size:clamp(48px,5.6vw,80px);line-height:1;letter-spacing:-.04em}
+.section-head .eyebrow{letter-spacing:.24em}
+.taste-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.taste-choice{padding:0;border:1px solid var(--line);background:var(--dark);display:flex;flex-direction:column;min-width:0;text-align:left;color:var(--paper);overflow:hidden;transition:transform .3s,border-color .3s}
+.taste-choice:hover{transform:translateY(-3px);border-color:var(--gold)}
+.taste-image{overflow:hidden;background:#231c16;aspect-ratio:1.52}
+.taste-image img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .6s cubic-bezier(.2,.65,.3,1)}
+.taste-choice:hover img{transform:scale(1.035)}
+.taste-copy{padding:24px;display:flex;flex-direction:column;flex:1}
+.taste-copy .eyebrow{margin:0 0 14px;font-size:10px;letter-spacing:.18em}
+.taste-copy h3{font-size:clamp(32px,3.3vw,52px);line-height:1.05;margin-bottom:12px}
+.taste-copy p{font-size:13px;color:var(--muted);margin-bottom:24px}.taste-link{font-size:12px;color:var(--gold);margin-top:auto}
+.drink{border-radius:3px}
+.drink-photo-stage{background:#241e1a}.drink-photo-stage .photo-beam,.drink-photo-stage .photo-vapour{display:none!important}.visual[data-view="photo"] .steam{display:none!important}
+.ritual-stage,.night-screen{border-radius:2px;overflow:hidden}.about{padding-top:40px;border-top:1px solid var(--line)}
+:root[data-theme=light] .taste-choice{background:#fffcf6}
+@media(max-width:1240px){.header nav{gap:11px;font-size:11px}.header .brand{font-size:18px}.header{padding:0 3vw;gap:9px}}
+@media(max-width:900px) and (min-width:721px){.header nav{gap:8px;font-size:10px}.header .brand{font-size:16px}.header .monogram{width:34px;height:34px;font-size:25px}.sound span{display:none}.header-actions{gap:5px}.taste-copy{padding:16px}}
+@media(max-width:720px){.header .brand{font-size:14px;gap:7px}.header .brand small{font-size:7px;letter-spacing:.12em}.header .monogram{width:31px;height:31px;font-size:23px}
+.hero{height:calc(100svh - 64px);min-height:560px;max-height:800px}.hero .hero-content{width:calc(100% - 32px);margin:0 16px 64px}.hero .hero-kicker{font-size:10px;letter-spacing:.32em}.hero .hero-content h1{font-size:clamp(40px,9.8vw,70px);line-height:1.1;letter-spacing:0}.hero .hero-content>p.hero-subtitle{font-size:14px}.hero .hero-film-wrap video{object-position:58% center}.hero .hero-foot{font-size:8px;letter-spacing:0;bottom:12px}.hero .hero-foot span:last-child{max-width:110px;text-align:right}.hero .actions{gap:8px;margin-top:18px}.hero .button{font-size:12px;padding:11px 12px;min-height:43px}
+.section{padding:60px 5vw}.section-head h2{font-size:clamp(43px,11vw,61px)}.taste-grid{grid-template-columns:1fr;gap:14px}.taste-choice{display:grid;grid-template-columns:41% 59%}.taste-image{height:100%;min-height:156px;aspect-ratio:unset}.taste-copy{padding:16px}.taste-copy h3{font-size:32px}.taste-copy p{font-size:12px;margin-bottom:12px}.taste-copy .eyebrow{font-size:9px;margin-bottom:6px}.taste-link{font-size:11px}.hero-kicker span{display:inline}}
+@media(prefers-reduced-motion:reduce){.taste-choice:hover,.taste-choice:hover img{transform:none}.hero .hero-image{transform:none}}
+
+/* Full brand title, user-approved wording. */
+.hero .hero-content h1{font-size:clamp(52px,7.55vw,125px);letter-spacing:.005em;white-space:nowrap}
+@media(max-width:900px) and (min-width:721px){.header .brand{font-size:14px}}
+@media(max-width:720px){.header .brand{font-size:12px}.header .brand small{font-size:7px}.hero .hero-content h1{font-size:clamp(38px,9.2vw,67px);white-space:normal;line-height:1.06}.hero-brand-prefix{display:block;font-size:.82em;margin-bottom:4px}.hero .hero-kicker{letter-spacing:.24em}}
+@media(max-width:365px){.header .brand{font-size:10.8px;gap:4px}.header .monogram{width:27px;height:27px;font-size:21px}.header .brand small{font-size:6px}.header-actions{gap:3px}.header{padding-inline:8px}.theme-toggle{min-width:52px}.sound{padding:7px}.hero .hero-content h1{font-size:34px}}
